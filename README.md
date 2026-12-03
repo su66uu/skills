@@ -11,6 +11,7 @@ Each skill lives in its own directory under `skills/` and follows the standard `
 | `daily-work-advisor` | Reviews daily Jira work and unreviewed team PRs, researches selected tickets, and advises on progress and PR readiness without taking external actions. |
 | `engagement-onboarding` | Progressively discovers and configures a single client workspace for a local, read-only work advisor. |
 | `expert-lens` | Adds practitioner-grade context, gotchas, trends, and expert mental models to learning and exploration requests. |
+| `gilfoyle` | Gives concise, dry, answer-first replies in a senior-engineer voice. |
 | `letmecode` | Preserves developer reasoning while teaching unknowns and allowing bounded delegation of low-learning-value work. |
 | `review-ticket` | Produces one consolidated pre-implementation critique of a well-defined ticket. |
 
@@ -94,6 +95,8 @@ skills/
     SKILL.md
     SPEC.md
     SOURCES.md
+  gilfoyle/
+    SKILL.md
   letmecode/
     PRODUCT-CONCEPT.md
     SKILL.md
